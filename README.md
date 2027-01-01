@@ -91,7 +91,7 @@ const PHONE='201278514020';
 const buy=document.getElementById('buy');
 if(PHONE){buy.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent('عايز أشتري أداة رتّب مكتبك');buy.target='_blank';buy.rel='noopener'}
 else buy.onclick=()=>{document.getElementById('soon').hidden=false};
-document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('01226833985');e.target.textContent='اتنسخ ✓'}catch(x){e.target.textContent='انسخ الرقم بإيدك'}};
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('01004583568');e.target.textContent='اتنسخ ✓'}catch(x){e.target.textContent='انسخ الرقم بإيدك'}};
 const DATA=[
  [['صور',['photo.jpg','trip.png']],['مستندات',['cv.pdf','report.docx','lecture.pdf']],['صوتيات',['song.mp3']]],
  [['2026 / نوفمبر',['trip.png','cv.pdf','song.mp3']],['2026 / ديسمبر',['photo.jpg','report.docx','lecture.pdf']]],
