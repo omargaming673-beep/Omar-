@@ -70,7 +70,7 @@ h1 span,h2 span{color:var(--gold)}h2{font-size:1.7rem;text-align:center;margin:0
 <h2>السعر</h2>
 <strong>99 ج</strong>دفعة واحدة
 <ul><li>الأداة بواجهة بزراير</li><li>ملف شرح بالعربي</li><li>لويندوز 10 و11 (محتاجة بايثون، وهو مجاني)</li></ul>
-<div class="wallet">حوّل على المحفظة<b dir="ltr">01226833985</b><button type="button" id="copy">نسخ الرقم</button><p>ابعت صورة التحويل على واتساب عشان يوصلك الملف.</p></div>
+<div class="wallet">حوّل على المحفظة<b dir="ltr">01004583568</b><button type="button" id="copy">نسخ الرقم</button><p>ابعت صورة التحويل على واتساب عشان يوصلك الملف.</p></div>
 <a class="btn" id="buy" href="#price">اطلب على واتساب</a>
 <p>واتساب: <b dir="ltr">01278514020</b></p>
 <p id="soon" hidden></p>
